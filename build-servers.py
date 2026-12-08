@@ -22,10 +22,6 @@ def min_servers(lst: list[tuple[int,int]], with_heap: bool = True) -> int:
 
         return len(end_times)
 
-    result = 0
-    working = 0
-    ordered = []
-
     for start, end in lst:
         ordered.append((start, 1))
         ordered.append((end, -1))
